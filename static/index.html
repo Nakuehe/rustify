@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rustify</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">🎵 Ru<span>stify</span></div>
+      <nav>
+        <button class="nav-item active" data-view="home">⌂&nbsp; Trang chủ</button>
+        <button class="nav-item" data-view="search">⌕&nbsp; Tìm kiếm</button>
+      </nav>
+      <div class="sidebar-section">
+        <div class="sidebar-header">
+          <span>Thư viện</span>
+          <button id="btn-new-playlist" title="Tạo playlist mới">＋</button>
+        </div>
+        <ul id="playlist-list" class="playlist-list"></ul>
+      </div>
+      <div class="sidebar-footer">
+        <button id="btn-rescan">⟳&nbsp; Quét lại thư viện</button>
+        <div id="library-info" class="muted"></div>
+      </div>
+    </aside>
+
+    <main class="main" id="main"></main>
+
+    <footer class="player">
+      <div class="player-left">
+        <img id="player-cover" class="player-cover" alt="" hidden>
+        <div class="player-meta">
+          <div id="player-title" class="player-title">—</div>
+          <div id="player-artist" class="player-artist muted">Chọn một bài hát để phát</div>
+        </div>
+      </div>
+      <div class="player-center">
+        <div class="controls">
+          <button id="btn-shuffle" class="ctrl" title="Phát ngẫu nhiên">🔀</button>
+          <button id="btn-prev" class="ctrl" title="Bài trước">⏮</button>
+          <button id="btn-play" class="ctrl play" title="Phát/Dừng (Space)">▶</button>
+          <button id="btn-next" class="ctrl" title="Bài sau">⏭</button>
+          <button id="btn-repeat" class="ctrl" title="Lặp lại">🔁</button>
+        </div>
+        <div class="seekrow">
+          <span id="time-current" class="time">0:00</span>
+          <input id="seek" type="range" min="0" max="1000" value="0" step="1" title="Tua">
+          <span id="time-total" class="time">0:00</span>
+        </div>
+      </div>
+      <div class="player-right">
+        <span class="vol-icon muted">🔊</span>
+        <input id="volume" type="range" min="0" max="100" value="80" title="Âm lượng">
+      </div>
+    </footer>
+  </div>
+
+  <div id="add-menu" class="add-menu" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>

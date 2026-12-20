@@ -1,0 +1,11 @@
+# Build
+/target/
+
+# Dữ liệu người dùng
+/playlists.json
+
+# Nhạc test (tạo lại bằng scripts/make-test-music.sh)
+/test-music/
+
+# macOS
+.DS_Store

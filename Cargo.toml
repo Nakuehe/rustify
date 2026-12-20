@@ -1,0 +1,17 @@
+[package]
+name = "rustify"
+version = "0.1.0"
+edition = "2021"
+description = "Spotify-like local music web app, written in Rust"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+walkdir = "2"
+lofty = "0.26"
+rust-embed = "8"
+
+[profile.release]
+strip = true
